@@ -1,17 +1,17 @@
 # Jynx Homebrew Tap
 
-Official Homebrew tap for [Jynx Mac Companion](https://getjynx.app/mac).
+Official Homebrew tap for [Jynx Mac Companion](https://getjynx.app/mac) (Apple-signed and notarized universal macOS 14+ binary).
 
 ## Install
 
 ```bash
-brew install --cask --no-quarantine jynxapp/tap/jynx
+brew install --cask jynxapp/tap/jynx
 ```
 
 ## Upgrade
 
 ```bash
-brew upgrade --cask --no-quarantine jynx
+brew upgrade --cask jynx
 ```
 
 ## Uninstall

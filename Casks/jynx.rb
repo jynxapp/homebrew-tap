@@ -1,6 +1,6 @@
 cask "jynx" do
-  version "1.5.0"
-  sha256 "2bd211b46943ce0d9a79b58a92a649b6176cf105779d7581fba241217783ac9c"
+  version "1.5.1"
+  sha256 "cf53822a0d22aeb1fad1829e44447de83f4c8f5f34c34cbc847f9268c88c0718"
 
   url "https://github.com/jynxapp/jynx/releases/download/mac-v#{version}/JynxMac-#{version}.zip"
   name "Jynx Mac Companion"
@@ -21,11 +21,4 @@ cask "jynx" do
     "~/Library/Application Support/JynxMac",
     "~/Library/Preferences/app.getjynx.mac.plist",
   ]
-
-  caveats <<~EOS
-    Until Apple Developer ID notarization is enabled, install with:
-      brew install --cask --no-quarantine jynxapp/tap/jynx
-    Or remove macOS quarantine after installing:
-      xattr -dr com.apple.quarantine "/Applications/Jynx Mac.app"
-  EOS
 end
