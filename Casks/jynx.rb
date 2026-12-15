@@ -21,4 +21,11 @@ cask "jynx" do
     "~/Library/Application Support/JynxMac",
     "~/Library/Preferences/app.getjynx.mac.plist",
   ]
+
+  caveats <<~EOS
+    Until Apple Developer ID notarization is enabled, install with:
+      brew install --cask --no-quarantine jynxapp/tap/jynx
+    Or remove macOS quarantine after installing:
+      xattr -dr com.apple.quarantine "/Applications/Jynx Mac.app"
+  EOS
 end
