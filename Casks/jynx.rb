@@ -1,6 +1,6 @@
 cask "jynx" do
-  version "1.5.1"
-  sha256 "cf53822a0d22aeb1fad1829e44447de83f4c8f5f34c34cbc847f9268c88c0718"
+  version "1.5.3"
+  sha256 "e4494f84dca4ff3ac4dd687b7025de762f58aaa69a1e0dc8bd11041ebda78eab"
 
   url "https://github.com/jynxapp/jynx/releases/download/mac-v#{version}/JynxMac-#{version}.zip"
   name "Jynx Mac Companion"
