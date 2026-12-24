@@ -1,8 +1,8 @@
 cask "jynx" do
-  version "1.5.5"
-  sha256 "52cabb51f557eb32cef6d0b3a720eea6161a76b3d1c29e9a1bd2a94d646409a9"
+  version "1.8.0"
+  sha256 "0e594b3177deb9541cb3d68dc7015e6bade7bc0e57a18b9bc128c37995683397"
 
-  url "https://github.com/jynxapp/jynx/releases/download/mac-v#{version}/JynxMac-#{version}.zip"
+  url "https://github.com/jynxapp/jynx/releases/download/mac-v#{version}/JynxMac-#{version}.dmg"
   name "Jynx Mac Companion"
   desc "Menu bar companion for Jynx hands-free voice control of AI coding agents"
   homepage "https://getjynx.app/mac"
